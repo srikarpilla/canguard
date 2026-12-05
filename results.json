@@ -1,0 +1,43 @@
+{
+  "per_fault": {
+    "overheat": {
+      "rules": 1.0,
+      "ml": 1.0,
+      "combined": 1.0
+    },
+    "oil_pressure_drop": {
+      "rules": 0.0,
+      "ml": 1.0,
+      "combined": 1.0
+    },
+    "sensor_stuck": {
+      "rules": 1.0,
+      "ml": 1.0,
+      "combined": 1.0
+    },
+    "dropout": {
+      "rules": 1.0,
+      "ml": 1.0,
+      "combined": 1.0
+    },
+    "voltage_sag": {
+      "rules": 1.0,
+      "ml": 1.0,
+      "combined": 1.0
+    },
+    "fuel_drift": {
+      "rules": 0.0,
+      "ml": 1.0,
+      "combined": 1.0
+    }
+  },
+  "healthy": {
+    "windows": 200,
+    "ml_false_positive_windows": 0,
+    "ml_fpr": 0.0,
+    "rule_false_alarm_runs": 0,
+    "runs": 10
+  },
+  "ml_window_recall": 0.99375,
+  "train_windows": 240
+}
